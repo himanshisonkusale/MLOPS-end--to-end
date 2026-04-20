@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# MLflow local files
+mlruns/
+mlflow.db
+
+# Virtual environment
+venv/
+.env
+.env.*
